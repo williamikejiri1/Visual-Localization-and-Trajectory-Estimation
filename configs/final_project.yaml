@@ -1,0 +1,10 @@
+# Yaml file where I keep the configs, added some other things which will we needed in the final project
+images_folder: "/home/william/Documents/Autonomous Driving Fall 2026/2011_09_26_drive_0014_sync/2011_09_26/2011_09_26_drive_0014_sync/image_02/data"
+camera_calibration_file: "/home/william/Documents/Autonomous Driving Fall 2026/2011_09_26_calib/2011_09_26/calib_cam_to_cam.txt"
+plot_path: "results/figs/total_trajectory_xz.png"
+plot_path_3d: "results/figs/trajectory_3d.png"
+traj_est_path: "results/traj_est.txt"
+traj_smooth_path: "results/traj_smooth.txt"
+process_noise: 0.01
+measurement_noise: 0.05
+oxts_folder: "/home/william/Documents/Autonomous Driving Fall 2026/2011_09_26_drive_0014_sync/2011_09_26/2011_09_26_drive_0014_sync/oxts/data"
